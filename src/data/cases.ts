@@ -646,8 +646,8 @@ const raw: CaseStudy[] = [
       { value: "1 min 58", label: "passées en moyenne sur un catalogue" },
       { value: "40 %", label: "d'un catalogue lu en moyenne" },
     ],
-    // Base de l'uplift précisée par le contributeur le 9/12 : exposés vs non exposés.
-    method: { type: "control_group", detail: "Visites en magasin mesurées par un tiers mesureur (Okube), en comparant une population exposée à la campagne à une population non exposée." },
+    // Base de l'uplift précisée par le contributeur le 9/12 : exposés vs non exposés ; méthode laissée en « mesureur tiers » (choix du 9/12).
+    method: { type: "third_party", detail: "Visites en magasin mesurées par un tiers mesureur (Okube), en comparant une population exposée à la campagne à une population non exposée." },
     nextSteps: "Analyser l'impact sur les performances en fonction des typologies de promotions et de produits affichés dans les créas. Analyser aussi les formats les plus contributeurs à la génération de trafic en magasin.",
     creatives: [],
   },
