@@ -23,10 +23,13 @@ export const LOGOS: Record<string, LogoAsset> = {
   "Mobsuccess": { src: "/logos/mobsuccess.png", ratio: 11.43 },
   "Nanotera": { src: "/logos/nanotera.png", ratio: 8.333 },
   "Aristid": { src: "/logos/aristid.svg", ratio: 5.158 },
+  "Havas": { src: "/logos/havas.png", ratio: 7.937 },
+  // Logo fourni pour Promotons : « promoaccro powered by RTB House » (nom affiché à confirmer avec le contributeur).
+  "Promotons": { src: "/logos/promotons.png", ratio: 5.195 },
 };
 
 /** Noms dont le logo est demandé mais pas encore reçu : le nom s'affiche en texte en attendant (le test les tolère). */
-export const LOGOS_PENDING: string[] = ["Havas", "Promotons"];
+export const LOGOS_PENDING: string[] = [];
 
 // Les textes passent par la typographie française (espaces insécables) : on compare les noms espaces normalisés.
 const norm = (s: string) => s.replace(/[  ]/g, " ").trim();

@@ -1,7 +1,8 @@
 # Roadmap — Nouveaux cas, classeur du 9/12
 
 - [x] 3 cas intégrés (12 au total) : Azira anonymisé (GSA, promotions par rayon), Havas anonymisé (GSS, compensation des catalogues papier), Promotons × Coopérative U
-- [ ] Logos Havas et Promotons à recevoir (nom affiché en texte en attendant)
+- [x] Logos Havas Media et Promoaccro (fourni pour Promotons : nom du contributeur à confirmer)
+- [x] Mentions « base de comparaison à préciser » (Jardiland) et « campagne sans IA non précisée » (Brico Dépôt) retirées des fiches ; questions posées directement aux contributeurs
 - [ ] Onglets Promotons Action (modèle non rempli) et B&M (vide) : à compléter par le contributeur
 - [ ] Points à vérifier avec les contributeurs : voir la revue du 9/12 (lecture des colonnes de leviers, KPI principal, méthode, années, bases de comparaison)
 

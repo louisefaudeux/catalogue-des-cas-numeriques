@@ -130,7 +130,6 @@ const raw: CaseStudy[] = [
       value: "−63 %",
       sentence: "de coût par visite en magasin, avec une hausse de 221 % des visites en magasin.",
       source: "DeepReach. Mesure par un tiers mesureur (Okube).",
-      note: "Base de comparaison à préciser",
     },
     results: [
       { value: "−63 %", label: "de coût par visite (CPV)" },
@@ -341,7 +340,7 @@ const raw: CaseStudy[] = [
     ],
     method: {
       type: "third_party",
-      detail: "Visites en magasin mesurées par un tiers mesureur indépendant, Adsquare. La base de comparaison « campagne sans IA » n'est pas précisée.",
+      detail: "Visites en magasin mesurées par un tiers mesureur indépendant, Adsquare.",
     },
     lessons: ["Le media trading et l'implémentation d'agents IA performants sont clés pour atteindre les meilleures performances possibles dans le pilotage des campagnes."],
     creatives: [
