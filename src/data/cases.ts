@@ -636,17 +636,18 @@ const raw: CaseStudy[] = [
     adjustments: "Les KPI et l'objectif principal ont évolué : d'un volume de consultations à une analyse de l'impact sur le trafic en magasin.",
     keyFigure: {
       value: "0,22 €",
-      sentence: "de coût par visite en magasin en moyenne, avec un uplift moyen de 26 %.",
-      source: "Promotons. Mesure des visites en magasin par un tiers mesureur (Okube).",
+      sentence: "de coût par visite en magasin en moyenne, avec un uplift moyen de 26 % entre population exposée et non exposée.",
+      source: "Promotons. Visites mesurées par un tiers mesureur (Okube), exposés vs non exposés.",
     },
     results: [
       { value: "0,22 €", label: "de coût par visite en magasin en moyenne" },
-      { value: "+26 %", label: "d'uplift moyen" },
+      { value: "+26 %", label: "d'uplift moyen, population exposée vs non exposée" },
       { value: "× 4", label: "de shoppers consultant les opérations en un an" },
       { value: "1 min 58", label: "passées en moyenne sur un catalogue" },
       { value: "40 %", label: "d'un catalogue lu en moyenne" },
     ],
-    method: { type: "third_party", detail: "Mesure des visites en magasin par un tiers mesureur (Okube)." },
+    // Base de l'uplift précisée par le contributeur le 9/12 : exposés vs non exposés.
+    method: { type: "control_group", detail: "Visites en magasin mesurées par un tiers mesureur (Okube), en comparant une population exposée à la campagne à une population non exposée." },
     nextSteps: "Analyser l'impact sur les performances en fonction des typologies de promotions et de produits affichés dans les créas. Analyser aussi les formats les plus contributeurs à la génération de trafic en magasin.",
     creatives: [],
   },
