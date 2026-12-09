@@ -1,3 +1,10 @@
+# Roadmap — Nouveaux cas, classeur du 9/12
+
+- [x] 3 cas intégrés (12 au total) : Azira anonymisé (GSA, promotions par rayon), Havas anonymisé (GSS, compensation des catalogues papier), Promotons × Coopérative U
+- [ ] Logos Havas et Promotons à recevoir (nom affiché en texte en attendant)
+- [ ] Onglets Promotons Action (modèle non rempli) et B&M (vide) : à compléter par le contributeur
+- [ ] Points à vérifier avec les contributeurs : voir la revue du 9/12 (lecture des colonnes de leviers, KPI principal, méthode, années, bases de comparaison)
+
 # Roadmap — Cas RONA (Aristid), classeur du 18/11
 
 - [x] 9e cas : RONA, apporté par Aristid ; titre proposé (enjeu non renseigné) ; 3 leviers = 3 colonnes (phases du projet), textes des lignes data et KPI repris dans « Fonctionnement »

@@ -25,6 +25,9 @@ export const LOGOS: Record<string, LogoAsset> = {
   "Aristid": { src: "/logos/aristid.svg", ratio: 5.158 },
 };
 
+/** Noms dont le logo est demandé mais pas encore reçu : le nom s'affiche en texte en attendant (le test les tolère). */
+export const LOGOS_PENDING: string[] = ["Havas", "Promotons"];
+
 // Les textes passent par la typographie française (espaces insécables) : on compare les noms espaces normalisés.
 const norm = (s: string) => s.replace(/[  ]/g, " ").trim();
 const BY_NAME = new Map(Object.entries(LOGOS).map(([k, v]) => [norm(k), v]));

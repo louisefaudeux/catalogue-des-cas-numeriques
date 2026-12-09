@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { CASES } from "./cases";
-import { LOGOS, logoOf, logoSize, LOGO_BOX } from "./logos";
+import { LOGOS, LOGOS_PENDING, logoOf, logoSize, LOGO_BOX } from "./logos";
 
 /** Proportions réelles du fichier : en-tête PNG ou viewBox SVG. */
 function fileRatio(src: string) {
@@ -17,8 +17,8 @@ describe("logos", () => {
   });
   it("cover every named brand and every contributor of the current cases", () => {
     for (const c of CASES) {
-      if (!c.anonymous) expect(logoOf(c.brand), c.brand).toBeDefined();
-      expect(logoOf(c.contributor), c.contributor).toBeDefined();
+      if (!c.anonymous && !LOGOS_PENDING.includes(c.brand)) expect(logoOf(c.brand), c.brand).toBeDefined();
+      if (!LOGOS_PENDING.includes(c.contributor)) expect(logoOf(c.contributor), c.contributor).toBeDefined();
     }
   });
   it("stay within their box whatever the proportions", () => {

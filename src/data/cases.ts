@@ -495,6 +495,157 @@ const raw: CaseStudy[] = [
       { label: "Déclinaisons sur les supports numériques et en magasin", ratio: "auto", src: "/cases/rona/declinaisons.jpg" },
     ],
   },
+  {
+    // Azira, cas anonymisé (classeur du 9/12). Les colonnes 2 et 3 ne décrivent pas de levier propre
+    // (contenu de la créa, zones isochrones, flux produit) : elles sont lues comme le détail du levier display (à confirmer).
+    slug: "gsa-promotions-rayons-fil-rouge",
+    brand: "Enseigne anonymisée",
+    anonymous: true,
+    partners: [],
+    contributor: "Azira",
+    period: "Fil rouge mensuel",
+    tags: {
+      pdvType: ids("GSA"), scale: slugify("National"), pdvCount: "Intégralité du parc",
+      frequency: slugify("Fil rouge"), mainKpi: slugify("Reach"),
+      environments: ids("Display / Programmatique"),
+      formats: ids("Bannière avec redirection vers catalogue enseigne"),
+      dataSources: ids("Flux produit (PIM / DAM / ERP)", "Donnée géolocalisée propriétaire régie", "Zones géographiques (IRIS, isochrones, zones de chalandise)"),
+    },
+    challenge: "Comment valoriser auprès du plus grand nombre les promotions commerciales de plusieurs rayons, pour l'ensemble du parc, semaine après semaine ?",
+    context: {
+      situation: "L'enseigne souhaitait relayer un dispositif déjà présent sur le social : promouvoir chaque semaine les produits de ses rayons partenaires (boucherie, poissonnerie, épicerie, etc.) afin de toucher un grand nombre de consommateurs et de générer des visites en magasin.",
+    },
+    levers: [{
+      title: "Formats pavé et interstitiel en display mobile",
+      format: "Produit mis en avant avec une promotion ponctuelle par rayon, et CTA pour consulter toutes les offres disponibles sur le site de l'enseigne.",
+      environments: ids("Display / Programmatique"),
+      data: "Donnée géolocalisée propriétaire ; zones isochrones (20 minutes maximum autour des magasins en zone rurale, 15 minutes en zone périurbaine) ; flux produit",
+      kpis: ["Reach", "Impressions", "CTR", "Trafic en magasin", "CPV", "CPIV"],
+      howItWorks: [
+        "Ciblage des profils les plus pertinents au sein des zones de chalandise des magasins concernés (25 ans et plus, CSP+).",
+        "Optimisation en continu de la campagne en fonction des performances.",
+      ],
+    }],
+    keyFigure: {
+      value: "6,9 M",
+      sentence: "d'impressions par mois en moyenne sur les six premiers mois, pour un CTR moyen de 0,8 %.",
+      source: "Azira. Reportings hebdomadaires et mensuels de la campagne.",
+    },
+    results: [
+      { value: "6,9 M", label: "d'impressions par mois en moyenne (six premiers mois)" },
+      { value: "0,8 %", label: "de CTR moyen par mois (six premiers mois)" },
+      { value: "0,96 %", label: "de CTR sur la campagne de février (6,6 M d'impressions)" },
+    ],
+    method: { type: "campaign_metrics", detail: "Reportings personnalisés par semaine et par mois avec différents KPI. Mesure des visites par un tiers mesureur partenaire." },
+    creatives: [],
+  },
+  {
+    // Havas, cas anonymisé (classeur du 9/12). Havas, apporteur, n'est pas répété en partenaire (même règle que Nanotera).
+    slug: "gss-compensation-catalogues-papier",
+    brand: "Enseigne anonymisée",
+    anonymous: true,
+    partners: [],
+    contributor: "Havas",
+    period: "Octobre 2024",
+    tags: {
+      pdvType: ids("GSS"), scale: slugify("Multilocal"), pdvCount: "30 % du parc",
+      frequency: slugify("Opération ponctuelle"), mainKpi: slugify("Reach"),
+      environments: ids("Display / Programmatique"),
+      formats: ids("Bannière avec redirection vers catalogue enseigne"),
+      dataSources: ids("Zones géographiques (IRIS, isochrones, zones de chalandise)"),
+    },
+    challenge: "Comment compenser en digital la réduction des catalogues papier ?",
+    context: {
+      situation: "Mesure de l'appétence catalogue de la cible sur chaque bassin de vie. Affectation des exemplaires en fonction de l'appétence catalogue sur le bassin.",
+    },
+    levers: [{
+      title: "Formats display web et mobile (DCO)",
+      format: "Formats display web et mobile mettant en avant une sélection de produits dynamique ainsi que l'adresse du point de vente (DCO).",
+      environments: ids("Display / Programmatique"),
+      data: "Donnée géolocalisée IRIS France Pub",
+      kpis: ["Couverture", "Répétition"],
+      howItWorks: [
+        "Affichage de publicités géolocalisées.",
+        "Surpression digitale pour compenser la réduction de catalogues sur les bassins concernés.",
+        "Mesure des sorties de caisse et calcul du retour sur investissement généré.",
+      ],
+    }],
+    keyFigure: {
+      value: "+20 %",
+      sentence: "de tickets de caisse sur la première semaine, avec 30 % de changement d'adresses de distribution à budget constant.",
+      source: "Havas. Mesure des sorties de caisse.",
+    },
+    results: [
+      { value: "+20 %", label: "de tickets de caisse sur la première semaine" },
+      { value: "30 %", label: "de changement d'adresses de distribution, à budget constant" },
+    ],
+    method: { type: "simple_comparison", detail: "Mesure des sorties de caisse sur la première semaine. Création d'un schéma directeur de distribution pour une campagne type." },
+    lessons: ["Surpression digitale pour compenser la réduction de catalogues sur les bassins concernés."],
+    nextSteps: "Création de nouveaux schémas directeurs sur des thématiques spécifiques (décoration…).",
+    creatives: [],
+  },
+  {
+    // Promotons pour Coopérative U (classeur du 9/12). Enjeu rédigé comme un objectif : titre proposé, objectif repris dans le contexte.
+    // Trois KPI principaux cochés : coût par visite magasin retenu (objectif de trafic en magasin). Colonne 3 : seul le KPI
+    // « Visites en magasins » est renseigné, rattaché au levier display (retargeting vers le magasin, mesuré par Okube).
+    slug: "cooperative-u-promotons",
+    brand: "Coopérative U",
+    partners: ["Okube (mesure)"],
+    contributor: "Promotons",
+    period: "Fil rouge 2026",
+    tags: {
+      pdvType: ids("GSA"), scale: slugify("Multilocal"), pdvCount: "Intégralité du parc",
+      frequency: slugify("Fil rouge"), mainKpi: slugify("Coût par visite magasin"),
+      environments: [...ids("Agrégateur catalogue"), ...ids("Display / Programmatique")],
+      formats: ids(
+        "Liseuse / catalogue feuilletable hébergé sur agrégateur",
+        "Bannière avec expérience intégrée",
+        "Bannière avec redirection vers catalogue agrégateur",
+      ),
+      dataSources: ids(
+        "Flux produit (PIM / DAM / ERP)",
+        "Donnée géolocalisée propriétaire régie",
+        "Zones géographiques (IRIS, isochrones, zones de chalandise)",
+        "Data shopper 1st party agrégateur",
+        "Data d'intention",
+      ),
+    },
+    challenge: "Comment passer de la consultation du catalogue à la génération de trafic en magasin ?",
+    context: {
+      situation: "Au début de la relation, l'objectif était de faire lire le catalogue sur des plateformes comme Promoaccro. Par la suite, la question s'est posée de la manière de mesurer et d'améliorer les performances de génération de trafic en magasin : l'objectif est passé de la maximisation du volume de consultations à la génération de trafic en magasin. L'objectif est double : exposer les opérations de Coopérative U auprès d'une audience intentionniste en phase de préparation d'achat, puis recibler ces mêmes utilisateurs en display afin d'avoir suffisamment de points de contact pour générer une visite en magasin, mesurée par Okube.",
+    },
+    levers: [
+      {
+        title: "Formats display",
+        environments: ids("Display / Programmatique"),
+        data: "Data shopper 1st party agrégateur",
+        kpis: ["Reach", "Visites en magasin"],
+        howItWorks: ["Promotons capitalise sur sa donnée géolocalisée propriétaire pour identifier les profils les plus pertinents autour de chaque point de vente de l'enseigne. Le studio créatif produit chaque semaine des bannières reprenant les codes visuels du catalogue papier, géocontextualisées avec l'adresse du point de vente de référence."],
+      },
+      {
+        title: "Format catalogue PDF",
+        environments: ids("Agrégateur catalogue"),
+        kpis: ["Consultations"],
+        howItWorks: [],
+      },
+    ],
+    adjustments: "Les KPI et l'objectif principal ont évolué : d'un volume de consultations à une analyse de l'impact sur le trafic en magasin.",
+    keyFigure: {
+      value: "0,22 €",
+      sentence: "de coût par visite en magasin en moyenne, avec un uplift moyen de 26 %.",
+      source: "Promotons. Mesure des visites en magasin par un tiers mesureur (Okube).",
+    },
+    results: [
+      { value: "0,22 €", label: "de coût par visite en magasin en moyenne" },
+      { value: "+26 %", label: "d'uplift moyen" },
+      { value: "× 4", label: "de shoppers consultant les opérations en un an" },
+      { value: "1 min 58", label: "passées en moyenne sur un catalogue" },
+      { value: "40 %", label: "d'un catalogue lu en moyenne" },
+    ],
+    method: { type: "third_party", detail: "Mesure des visites en magasin par un tiers mesureur (Okube)." },
+    nextSteps: "Analyser l'impact sur les performances en fonction des typologies de promotions et de produits affichés dans les créas. Analyser aussi les formats les plus contributeurs à la génération de trafic en magasin.",
+    creatives: [],
+  },
 ];
 
 export const CASES: CaseStudy[] = deepTypo(raw);
