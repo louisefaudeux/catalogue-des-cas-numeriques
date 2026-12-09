@@ -61,7 +61,7 @@ describe("case data", () => {
   it("keeps one lever per LEVIER column of the workbook, never merged (classeur du 17/11)", () => {
     const expected: Record<string, number> = {
       netto: 1, jardiland: 1, "gsa-display-drive-to-store": 1, "feu-vert": 3, carrefour: 3, but: 4, "brico-depot": 1, "cooperative-u": 4, rona: 3,
-      "gsa-promotions-rayons-fil-rouge": 1, "gss-compensation-catalogues-papier": 1, "cooperative-u-promotons": 2,
+      "gsa-promotions-rayons-fil-rouge": 2, "gss-compensation-catalogues-papier": 1, "cooperative-u-promotons": 2,
     };
     for (const [slug, n] of Object.entries(expected)) expect(CASES.find((c) => c.slug === slug)?.levers.length, slug).toBe(n);
   });

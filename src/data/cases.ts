@@ -495,8 +495,8 @@ const raw: CaseStudy[] = [
     ],
   },
   {
-    // Azira, cas anonymisé (classeur du 9/12). Les colonnes 2 et 3 ne décrivent pas de levier propre
-    // (contenu de la créa, zones isochrones, flux produit) : elles sont lues comme le détail du levier display (à confirmer).
+    // Azira, cas anonymisé (classeur du 9/12). Leviers 1 et 2 = colonnes 1 et 2 (validé le 9/12).
+    // Colonne 3 (seulement « Flux produit » en data) : traitement en attente du contributeur, non affichée ; le flux produit reste dans les tags.
     slug: "gsa-promotions-rayons-fil-rouge",
     brand: "Enseigne anonymisée",
     anonymous: true,
@@ -514,17 +514,22 @@ const raw: CaseStudy[] = [
     context: {
       situation: "L'enseigne souhaitait relayer un dispositif déjà présent sur le social : promouvoir chaque semaine les produits de ses rayons partenaires (boucherie, poissonnerie, épicerie, etc.) afin de toucher un grand nombre de consommateurs et de générer des visites en magasin.",
     },
-    levers: [{
-      title: "Formats pavé et interstitiel en display mobile",
-      format: "Produit mis en avant avec une promotion ponctuelle par rayon, et CTA pour consulter toutes les offres disponibles sur le site de l'enseigne.",
-      environments: ids("Display / Programmatique"),
-      data: "Donnée géolocalisée propriétaire ; zones isochrones (20 minutes maximum autour des magasins en zone rurale, 15 minutes en zone périurbaine) ; flux produit",
-      kpis: ["Reach", "Impressions", "CTR", "Trafic en magasin", "CPV", "CPIV"],
-      howItWorks: [
-        "Ciblage des profils les plus pertinents au sein des zones de chalandise des magasins concernés (25 ans et plus, CSP+).",
-        "Optimisation en continu de la campagne en fonction des performances.",
-      ],
-    }],
+    levers: [
+      {
+        title: "Formats pavé et interstitiel en display mobile",
+        environments: ids("Display / Programmatique"),
+        data: "Donnée géolocalisée propriétaire",
+        kpis: ["Reach", "Impressions", "CTR", "Trafic en magasin", "CPV", "CPIV"],
+        howItWorks: ["Ciblage des profils les plus pertinents au sein des zones de chalandise des magasins concernés (25 ans et plus, CSP+)."],
+      },
+      {
+        title: "Produit en promotion par rayon et CTA vers le site de l'enseigne",
+        format: "Produit mis en avant avec une promotion ponctuelle par rayon ; CTA pour consulter toutes les offres disponibles sur le site de l'enseigne.",
+        environments: ids("Display / Programmatique"),
+        data: "Zones isochrones : 20 minutes maximum autour des magasins en zone rurale, 15 minutes maximum en zone périurbaine",
+        howItWorks: ["Optimisation en continu de la campagne en fonction des performances."],
+      },
+    ],
     keyFigure: {
       value: "6,9 M",
       sentence: "d'impressions par mois en moyenne sur les six premiers mois, pour un CTR moyen de 0,8 %.",
