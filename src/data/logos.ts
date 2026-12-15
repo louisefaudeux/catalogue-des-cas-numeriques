@@ -26,6 +26,7 @@ export const LOGOS: Record<string, LogoAsset> = {
   "Havas": { src: "/logos/havas.png", ratio: 7.937 },
   // Logo fourni pour Promotons : « promoaccro powered by RTB House » (nom affiché à confirmer avec le contributeur).
   "Promotons": { src: "/logos/promotons.png", ratio: 5.195 },
+  "Groupe Parade": { src: "/logos/groupe-parade.png", ratio: 4.25 },
 };
 
 /** Noms dont le logo est demandé mais pas encore reçu : le nom s'affiche en texte en attendant (le test les tolère). */

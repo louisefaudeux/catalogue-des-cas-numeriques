@@ -48,7 +48,7 @@ const ids = (...l: string[]) => l.map(slugify);
 
 const raw: CaseStudy[] = [
   // Cas réels uniquement (cas fictifs retirés le 17/11). Source : classeur « Bibliotheque_Cas_Template_DigitPro », version du 17/11/2026 (15 h 40).
-  // Seul le cas Azerion est anonymisé (enseigne non nommée par le contributeur) ; les autres enseignes sont nommées (validé le 17/11).
+  // Seuls les cas dont le contributeur n'a pas nommé l'enseigne sont anonymisés (Azerion, Azira n° 2, Havas, Groupe Parade) ; les autres enseignes sont nommées (validé le 17/11).
   {
     slug: "netto",
     brand: "Netto",
@@ -649,6 +649,57 @@ const raw: CaseStudy[] = [
     // Base de l'uplift précisée par le contributeur le 9/12 : exposés vs non exposés ; méthode laissée en « mesureur tiers » (choix du 9/12).
     method: { type: "third_party", detail: "Visites en magasin mesurées par un tiers mesureur (Okube), en comparant une population exposée à la campagne à une population non exposée." },
     nextSteps: "Analyser l'impact sur les performances en fonction des typologies de promotions et de produits affichés dans les créas. Analyser aussi les formats les plus contributeurs à la génération de trafic en magasin.",
+    creatives: [],
+  },
+  {
+    // Groupe Parade, cas anonymisé (classeur reçu le 15/12). Titre proposé à partir de l'enjeu saisi (« Comment valoriser une offre
+    // commerciale à travers un nouveau canal de communication ? »). Deux KPI principaux cochés (CTR, Reach) : CTR retenu, seul KPI
+    // assorti d'un résultat. Nombre de PDV non coché. « Site/App Enseigne » ajouté aux environnements pour le levier 2 (liseuse
+    // sur le site de l'enseigne, format coché par le contributeur). L'A/B test porte sur les redirections et ses résultats ne sont
+    // pas fournis : les taux remontés sont des indicateurs de campagne.
+    slug: "gsa-carrousel-rcs-noel",
+    brand: "Enseigne anonymisée",
+    anonymous: true,
+    partners: [],
+    contributor: "Groupe Parade",
+    period: "Noël 2026 (lancement le 26 octobre)",
+    tags: {
+      pdvType: ids("GSA"), scale: slugify("Multilocal"), pdvCount: "Non précisé",
+      frequency: slugify("Opération ponctuelle"), mainKpi: slugify("CTR"),
+      environments: ids("Site/App Enseigne", "WhatsApp/Messenger/RCS"),
+      formats: ids("Liseuse / catalogue feuilletable hébergé sur site/app enseigne"),
+      dataSources: ids("Flux produit (PIM / DAM / ERP)", "CRM / Programme de fidélité enseigne"),
+    },
+    challenge: "Comment valoriser les offres du catalogue de Noël à travers un nouveau canal de communication, le RCS ?",
+    context: {
+      situation: "Émerger auprès des clients via un nouveau canal de communication, le RCS, sur le temps fort Noël, pour promouvoir les offres de la période.",
+    },
+    levers: [
+      {
+        title: "Carrousel RCS",
+        environments: ids("WhatsApp/Messenger/RCS"),
+        data: "CRM / Programme de fidélité de l'enseigne",
+        kpis: ["Taux d'ouverture", "CTR"],
+        howItWorks: ["Ciblage de données CRM sur des clients acheteurs au Noël précédent et sur des clients non acheteurs au Noël précédent."],
+      },
+      {
+        title: "Liseuse catalogue sur le site de l'enseigne",
+        environments: ids("Site/App Enseigne"),
+        data: "Flux produits",
+        kpis: ["Nombre de visiteurs uniques", "Nombre de visiteurs engagés", "Nombre de clics sur les pages", "Taux de rebond"],
+        howItWorks: ["Liseuse activée en fonction du ciblage."],
+      },
+    ],
+    keyFigure: {
+      value: "91,3 %",
+      sentence: "de taux d'ouverture des messages RCS, pour un taux de clic de 11 %.",
+      source: "Groupe Parade. Indicateurs de campagne.",
+    },
+    results: [
+      { value: "91,3 %", label: "de taux d'ouverture" },
+      { value: "11 %", label: "de taux de clic" },
+    ],
+    method: { type: "campaign_metrics", detail: "Mise en place d'un A/B test pour évaluer la pertinence des redirections." },
     creatives: [],
   },
 ];

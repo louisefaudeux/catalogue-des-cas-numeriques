@@ -1,3 +1,10 @@
+# Roadmap — Cas Groupe Parade, classeur du 15/12
+
+- [x] 13e cas : Groupe Parade, enseigne anonymisée (GSA, carrousel RCS sur le temps fort Noël) ; titre proposé à partir de l'enjeu saisi ; 2 leviers = 2 colonnes
+- [x] KPI principal : CTR retenu (CTR et Reach cochés) ; « Site/App Enseigne » ajouté pour le levier liseuse ; méthode en indicateurs de campagne (A/B test sur les redirections, résultats non fournis)
+- [x] Logo Groupe Parade (PNG transparent, rogné)
+- [ ] À vérifier avec le contributeur : nombre de PDV, KPI principal, base des taux (messages envoyés ou délivrés, volumes), résultats de l'A/B test et du levier liseuse, résultats provisoires ou finaux, dimension multilocale, créa du carrousel
+
 # Roadmap — Nouveaux cas, classeur du 9/12
 
 - [x] 3 cas intégrés (12 au total) : Azira anonymisé (GSA, promotions par rayon), Havas anonymisé (GSS, compensation des catalogues papier), Promotons × Coopérative U
