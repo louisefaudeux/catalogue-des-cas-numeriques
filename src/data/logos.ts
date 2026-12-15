@@ -16,6 +16,7 @@ export const LOGOS: Record<string, LogoAsset> = {
   "Brico Dépôt": { src: "/logos/brico-depot.svg", ratio: 1.644 },
   "Coopérative U": { src: "/logos/cooperative-u.png", ratio: 4.339 },
   "RONA": { src: "/logos/rona.png", ratio: 4.425 },
+  "JouéClub": { src: "/logos/joueclub.png", ratio: 5.208 },
   // Apporteurs de cas
   "Azira": { src: "/logos/azira.png", ratio: 4.991 },
   "DeepReach": { src: "/logos/deepreach.png", ratio: 5.412 },
@@ -27,6 +28,7 @@ export const LOGOS: Record<string, LogoAsset> = {
   // Logo fourni pour Promotons : « promoaccro powered by RTB House » (nom affiché à confirmer avec le contributeur).
   "Promotons": { src: "/logos/promotons.png", ratio: 5.195 },
   "Groupe Parade": { src: "/logos/groupe-parade.png", ratio: 4.25 },
+  "Fidme": { src: "/logos/fidme.png", ratio: 4.544 },
 };
 
 /** Noms dont le logo est demandé mais pas encore reçu : le nom s'affiche en texte en attendant (le test les tolère). */

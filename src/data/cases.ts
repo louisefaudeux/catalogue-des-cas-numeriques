@@ -702,6 +702,135 @@ const raw: CaseStudy[] = [
     method: { type: "campaign_metrics", detail: "Mise en place d'un A/B test pour évaluer la pertinence des redirections." },
     creatives: [],
   },
+  {
+    // Fidme pour Coopérative U (classeur reçu le 15/12). KPI principal « Autre » : nombre de consultations et temps passé (sans chiffre
+    // fourni). Leviers 1 et 3 saisis « Owned » : ils se déroulent dans l'application Fidme, d'où le badge « Agrégateur catalogue ».
+    // « Display / Programmatique » coché sans levier correspondant : laissé tel que coché. Base des +14 % et +13 % non précisée.
+    // Planche des créas : nom, numéro et code-barres de la carte U masqués (données personnelles).
+    slug: "cooperative-u-fidme",
+    brand: "Coopérative U",
+    partners: [],
+    contributor: "Fidme",
+    period: "Fil rouge 2025",
+    tags: {
+      pdvType: ids("GSA"), scale: slugify("National"), pdvCount: "70 % du parc",
+      frequency: slugify("Fil rouge"), mainKpi: slugify("Autre"),
+      environments: ids("Agrégateur catalogue", "Display / Programmatique"),
+      formats: ids(
+        "Liseuse / catalogue feuilletable hébergé sur agrégateur",
+        "Bannière avec redirection vers catalogue agrégateur",
+        "Catalogue intégré liste de courses",
+      ),
+      dataSources: ids("Donnée géolocalisée propriétaire régie", "CRM / Programme de fidélité enseigne", "Data shopper 1st party agrégateur"),
+      otherSpecified: { mainKpi: "Nombre de consultations et temps passé" },
+    },
+    challenge: "Comment médiatiser le catalogue digital au bon moment du parcours d'achat, afin de créer du trafic en points de vente ?",
+    context: {
+      situation: "Catalogue papier hebdomadaire comme levier principal, sous pression Stop Pub / OuiPub.",
+      trigger: "Montée en puissance du Stop Pub / OuiPub : nécessité de trouver une alternative digitale au prospectus.",
+      constraints: "Garantir une diffusion autour des magasins sélectionnés.",
+    },
+    levers: [
+      {
+        title: "Ciblage fidélité / ciblage recrutement + géoloc PDV",
+        format: "Push aux encartés ou non encartés sur la zone.",
+        environments: ids("Agrégateur catalogue"),
+        data: "Data shopper 1st party Fidme",
+        kpis: ["Visites magasin"],
+        howItWorks: ["Pushs sponsorisés géociblés sur les zones de chalandise des magasins."],
+      },
+      {
+        title: "Catalogue digital par magasin en avant-première",
+        environments: ids("Agrégateur catalogue"),
+        data: "Data 1st party Fidme + sélection magasin préféré",
+        kpis: ["Lecture catalogues et temps passé"],
+        howItWorks: ["Consultation en avant-première des offres du magasin préféré. Personnalisation à l'échelle d'un encarté et/ou du PDV."],
+      },
+      {
+        title: "Intégration liste de courses + carte fidélité + onglet catalogues + espace dédié à l'enseigne",
+        environments: ids("Agrégateur catalogue"),
+        data: "Données comportementales d'achat + carte fidélité + recrutement autour des zones de chalandise",
+        kpis: ["Ouvertures cartes Fid U"],
+        howItWorks: ["Détection automatique des promos catalogue dans la liste de courses (Fidme Courses) + créditement fidélité en caisse."],
+      },
+    ],
+    keyFigure: {
+      value: "+14 %",
+      sentence: "de visites en magasin, sur 70 % du parc et sur un an.",
+      source: "Fidme. Données app Fidme et Fidme Courses (SDK propriétaire).",
+    },
+    results: [
+      { value: "+14 %", label: "de visites en magasin" },
+      { value: "+13 %", label: "d'ouvertures de cartes Fid U" },
+    ],
+    method: { type: "simple_comparison", detail: "Données app Fidme et Fidme Courses (SDK propriétaire). Périmètre : 70 % du parc, sur un an. Comparatif vs catalogue papier non disponible." },
+    nextSteps: "Installer un mesureur tiers pour appuyer la performance de l'appli sur les visites en magasin auprès du réseau.",
+    creatives: [
+      { label: "Planche des créas : pop-up, notification push, bannière et espace prospectus Fidme Courses, catalogue par point de vente, bannière sous carte U", ratio: "auto", src: "/cases/cooperative-u-fidme/creas.jpg" },
+    ],
+  },
+  {
+    // Fidme pour JouéClub (classeur reçu le 15/12). Mêmes lectures que le cas Coopérative U (KPI « Autre » sans chiffre, leviers dans
+    // l'application Fidme). Situation de départ saisie « catalogue papier hebdomadaire » (texte repris du cas Coopérative U) :
+    // « hebdomadaire » retiré en attendant la confirmation du contributeur. « JC » écrit en toutes lettres. « (KPI à compléter) » retiré.
+    // Planche des créas : nom du titulaire de la carte masqué.
+    slug: "joueclub",
+    brand: "JouéClub",
+    partners: [],
+    contributor: "Fidme",
+    period: "Fil rouge 2025",
+    tags: {
+      pdvType: ids("GSS"), scale: slugify("National"), pdvCount: "Intégralité du parc",
+      frequency: slugify("Fil rouge"), mainKpi: slugify("Autre"),
+      environments: ids("Agrégateur catalogue", "Display / Programmatique"),
+      formats: ids("Liseuse / catalogue feuilletable hébergé sur agrégateur", "Bannière avec redirection vers catalogue agrégateur"),
+      dataSources: ids("Donnée géolocalisée propriétaire régie", "Data shopper 1st party agrégateur"),
+      otherSpecified: { mainKpi: "Nombre de consultations et temps passé" },
+    },
+    challenge: "Comment atteindre les bonnes audiences shoppers et générer du trafic en magasin via le catalogue digital ?",
+    context: {
+      situation: "Catalogue papier comme levier principal, sous pression Stop Pub / OuiPub.",
+      trigger: "Montée en puissance du Stop Pub / OuiPub : nécessité de trouver une alternative digitale au prospectus.",
+    },
+    levers: [
+      {
+        title: "Ciblage national 1st party Fidme (fidélité et recrutement)",
+        environments: ids("Agrégateur catalogue"),
+        data: "Data shopper 1st party Fidme",
+        kpis: ["Nouvelles cartes JouéClub ajoutées"],
+        howItWorks: ["Pushs sponsorisés saisonniers ciblés selon le profil JouéClub."],
+      },
+      {
+        title: "Catalogue digital par PDV + alertes promos",
+        environments: ids("Agrégateur catalogue"),
+        data: "Sélection magasin préféré",
+        kpis: ["Lecture catalogue"],
+        howItWorks: ["Consultation du catalogue du magasin préféré sélectionné en amont + alertes à chaque sortie de catalogue."],
+      },
+      {
+        title: "Carte de fidélité digitalisée + onglet catalogues + espace dédié à l'enseigne",
+        environments: ids("Agrégateur catalogue"),
+        data: "Carte de fidélité JouéClub + recrutement autour des zones",
+        kpis: ["Ouvertures cartes JouéClub", "Rétention à 1 mois"],
+        howItWorks: ["Créditement du programme fidélité en caisse + catalogues accessibles sous la carte pour maintenir le lien avec l'enseigne."],
+      },
+    ],
+    keyFigure: {
+      value: "+50 %",
+      sentence: "de nouvelles cartes JouéClub ajoutées par mois, sur l'intégralité du parc, par rapport à l'année précédente.",
+      source: "Fidme. Comparatif annuel vs N-1.",
+    },
+    results: [
+      { value: "+50 %", label: "de nouvelles cartes JouéClub ajoutées par mois" },
+      { value: "+10 %", label: "d'ouvertures de cartes JouéClub" },
+      { value: "+11 %", label: "d'utilisateurs de cartes concurrentes" },
+      { value: "40,75 %", label: "de rétention à 1 mois" },
+    ],
+    method: { type: "simple_comparison", detail: "Comparatif annuel vs N-1. Périmètre : intégralité du parc, sur un an. Comparatif vs catalogue papier non disponible." },
+    creatives: [
+      { label: "Planche des créas : bannière home page, onglet Promotions, espace enseigne, bannière sous carte de fidélité, catalogue", ratio: "auto", src: "/cases/joueclub/creas.jpg" },
+    ],
+  },
 ];
 
 export const CASES: CaseStudy[] = deepTypo(raw);
