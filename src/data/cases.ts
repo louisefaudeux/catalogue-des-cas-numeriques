@@ -705,7 +705,7 @@ const raw: CaseStudy[] = [
   {
     // Fidme pour Coopérative U (classeur reçu le 15/12). KPI principal « Autre » : nombre de consultations et temps passé (sans chiffre
     // fourni). Leviers 1 et 3 saisis « Owned » : ils se déroulent dans l'application Fidme, d'où le badge « Agrégateur catalogue ».
-    // « Display / Programmatique » coché sans levier correspondant : laissé tel que coché. Base des +14 % et +13 % non précisée.
+    // « Display / Programmatique » coché sans levier correspondant : laissé tel que coché. Bases précisées par Fidme le 16/12 : visites vs période sans campagne ; ouvertures de cartes vs période avant campagne et même période N-1.
     // Planche des créas : nom, numéro et code-barres de la carte U masqués (données personnelles).
     slug: "cooperative-u-fidme",
     brand: "Coopérative U",
@@ -756,14 +756,14 @@ const raw: CaseStudy[] = [
     ],
     keyFigure: {
       value: "+14 %",
-      sentence: "de visites en magasin, sur 70 % du parc et sur un an.",
+      sentence: "de visites en magasin par rapport à la période sans campagne, sur 70 % du parc et sur un an.",
       source: "Fidme. Données app Fidme et Fidme Courses (SDK propriétaire).",
     },
     results: [
       { value: "+14 %", label: "de visites en magasin" },
       { value: "+13 %", label: "d'ouvertures de cartes Fid U" },
     ],
-    method: { type: "simple_comparison", detail: "Données app Fidme et Fidme Courses (SDK propriétaire). Périmètre : 70 % du parc, sur un an. Comparatif vs catalogue papier non disponible." },
+    method: { type: "simple_comparison", detail: "Données app Fidme et Fidme Courses (SDK propriétaire). Visites en magasin comparées à la période sans campagne ; ouvertures de cartes comparées à la période précédant la campagne et à la même période de l'année précédente (notamment pour Noël). Périmètre : 70 % du parc, sur un an. Comparatif vs catalogue papier non disponible." },
     nextSteps: "Installer un mesureur tiers pour appuyer la performance de l'appli sur les visites en magasin auprès du réseau.",
     creatives: [
       { label: "Planche des créas : pop-up, notification push, bannière et espace prospectus Fidme Courses, catalogue par point de vente, bannière sous carte U", ratio: "auto", src: "/cases/cooperative-u-fidme/creas.jpg" },
@@ -826,7 +826,7 @@ const raw: CaseStudy[] = [
       { value: "+11 %", label: "d'utilisateurs de cartes concurrentes" },
       { value: "40,75 %", label: "de rétention à 1 mois" },
     ],
-    method: { type: "simple_comparison", detail: "Comparatif annuel vs N-1. Périmètre : intégralité du parc, sur un an. Comparatif vs catalogue papier non disponible." },
+    method: { type: "simple_comparison", detail: "Comparatif annuel vs N-1, mesuré avec le SDK propriétaire de Fidme. Ouvertures de cartes comparées à la période précédant la campagne et à la même période de l'année précédente (notamment pour Noël). Périmètre : intégralité du parc, sur un an. Comparatif vs catalogue papier non disponible." },
     creatives: [
       { label: "Planche des créas : bannière home page, onglet Promotions, espace enseigne, bannière sous carte de fidélité, catalogue", ratio: "auto", src: "/cases/joueclub/creas.jpg" },
     ],

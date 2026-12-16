@@ -3,8 +3,9 @@
 - [x] 14e et 15e cas : Fidme × Coopérative U (70 % du parc) et Fidme × JouéClub (intégralité du parc) ; 3 leviers chacun = 3 colonnes ; titres des contributeurs conservés
 - [x] KPI principal « Autre » : nombre de consultations et temps passé ; leviers saisis « Owned » badgés « Agrégateur catalogue » (application Fidme) ; « Display / Programmatique » laissé tel que coché
 - [x] JouéClub : « hebdomadaire » retiré de la situation de départ (texte repris du cas Coopérative U), « JC » écrit en toutes lettres, « (KPI à compléter) » retiré
+- [x] Bases de comparaison précisées par Fidme (16/12) et reportées dans la méthode des deux cas : visites vs période sans campagne, ouvertures de cartes vs période avant campagne et même période N-1
 - [x] Logos Fidme et JouéClub ; planches de créas, avec nom, numéro et code-barres de carte de fidélité masqués
-- [ ] À vérifier avec Fidme : chiffres de consultation et de temps passé (KPI principal), base des +14 % et +13 % (Coopérative U), rythme des catalogues papier JouéClub, sens des « +11 % d'utilisateurs de cartes concurrentes » et des « +50 %/mois », display coché sans levier, « cartes Fid U »
+- [ ] À vérifier avec Fidme : chiffres de consultation et de temps passé (KPI principal), rythme des catalogues papier JouéClub, sens des « +11 % d'utilisateurs de cartes concurrentes » et des « +50 %/mois », display coché sans levier, « cartes Fid U »
 
 # Roadmap — Cas Groupe Parade, classeur du 15/12
 
